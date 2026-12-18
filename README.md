@@ -4,9 +4,9 @@ RESTful веб-сервис на базе Spring Boot для управлени�
 
 ## 🛠 Стек технологий
 
-* **Java** 17+ (используются `record` для DTO)
+* **Java** 25+ (используются `record` для DTO)
 * **Spring Boot** (Spring Web)
-* **Maven / Gradle** *(укажите используемый сборщик)*
+* **Gradle**
 
 ## 📁 Структура проекта
 
@@ -142,7 +142,12 @@ src/main/java/com/example/autosalon/
    git clone <URL_вашего_репозитория>
    ```
 2. Перейдите в корневую папку проекта и запустите приложение через терминал:
-   ```bash
-   ./mvnw spring-boot:run
-   ```
+   * **Linux / macOS:**
+     ```bash
+     ./gradlew bootRun
+     ```
+   * **Windows:**
+     ```cmd
+     gradlew.bat bootRun
+     ```
    Или запустите класс `AutosalonApplication` напрямую из вашей IDE. Приложение запустится по умолчанию на `http://localhost:8080`.
